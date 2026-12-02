@@ -1,6 +1,6 @@
 cask "everything" do
-  version "0.1.85"
-  sha256 "04d4f1ddf37f757aa93bb7a726becb1141c625d079959fedb3cb3a49c493a3b1"
+  version "0.1.86"
+  sha256 "6f1f44586ca163a5cfec1d9f4e0b5b652be8a53002e2cc3d92b83949c316679f"
 
   url "https://github.com/seedds/EverythingMac/releases/download/v#{version}/EverythingMac-#{version}-arm64.dmg"
   name "EverythingMac"
